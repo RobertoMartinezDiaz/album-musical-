@@ -4,13 +4,13 @@ import java.util.ArrayList;
 import java.util.List;
 
 public abstract class Obra {
-    private String clave;
-    private String nombre;
-    private String genero;
+    private final String clave;
+    private final String nombre;
+    private final String genero;
     private int existencias;
-    private int existenciaMinima;
+    private final int existenciaMinima;
     private Compañia derechosActuales;
-    private List<Edicion> ediciones = new ArrayList<>();
+    private final List<Edicion> ediciones = new ArrayList<>();
 
     public Obra(String clave, String nombre, String genero, int existencias,
                 int existenciaMinima, Compañia derechosActuales) {

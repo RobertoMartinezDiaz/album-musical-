@@ -3,7 +3,7 @@ package co.edu.udec.poo.roberto.martinez.domain.model;
 import java.util.List;
 
 public class Grupo extends Artista {
-    private List<String> integrantes;
+    private final List<String> integrantes;
 
     public Grupo(String nombre, String paisOrigen, String estiloMusical, List<String> integrantes) {
         super(nombre, paisOrigen, estiloMusical);

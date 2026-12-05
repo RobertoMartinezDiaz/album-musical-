@@ -4,10 +4,10 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class Compañia {
-    private String nombre;
-    private String paisSede;
-    private Direccion direccion;
-    private List<Edicion> ediciones = new ArrayList<>();
+    private final String nombre;
+    private final String paisSede;
+    private final Direccion direccion;
+    private final List<Edicion> ediciones = new ArrayList<>();
 
     public Compañia(String nombre, Direccion direccion, String paisSede) {
         this.nombre = nombre;

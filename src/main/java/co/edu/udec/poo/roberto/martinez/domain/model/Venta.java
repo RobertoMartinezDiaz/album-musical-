@@ -3,9 +3,9 @@ package co.edu.udec.poo.roberto.martinez.domain.model;
 import java.time.LocalDate;
 
 public class Venta {
-    private LocalDate fecha;
-    private int cantidad;
-    private Obra obra;
+    private final LocalDate fecha;
+    private final int cantidad;
+    private final Obra obra;
 
     public Venta(Obra obra, int cantidad, LocalDate fecha) {
         this.obra = obra;
