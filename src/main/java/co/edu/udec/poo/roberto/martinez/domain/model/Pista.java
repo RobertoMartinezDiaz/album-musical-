@@ -1,9 +1,9 @@
 package co.edu.udec.poo.roberto.martinez.domain.model;
 
 public class Pista {
-    private int numero;
-    private String titulo;
-    private int duracionSegundos;
+    private final int numero;
+    private final String titulo;
+    private final int duracionSegundos;
 
     public Pista(int numero, String titulo, int duracionSegundos) {
         this.numero = numero;

@@ -4,10 +4,10 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class CD extends Obra {
-    private int numeroCd;
-    private double pvp;
-    private List<Pista> pistas = new ArrayList<>();
-    private List<Artista> artistas;
+    private final int numeroCd;
+    private final double pvp;
+    private final List<Pista> pistas = new ArrayList<>();
+    private final List<Artista> artistas;
 
     public CD(String clave, String nombre, String genero, int existencias, int existenciaMinima,
               Compañia derechos, int numeroCd, double pvp, List<Artista> artistas) {

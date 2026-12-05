@@ -4,10 +4,10 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class Coleccion extends Obra {
-    private String promotor;
-    private double pvp;
-    private double descuento; // porcentaje
-    private List<CD> cds;
+    private final String promotor;
+    private final double pvp;
+    private final double descuento; // porcentaje
+    private final List<CD> cds;
 
     public Coleccion(String clave, String nombre, String genero, int existencias, int existenciaMinima,
                      Compañia derechos, String promotor, double pvp, double descuento, List<CD> cds) {

@@ -1,9 +1,9 @@
 package co.edu.udec.poo.roberto.martinez.domain.model;
 
 public abstract class Artista {
-    private String nombre;
-    private String paisOrigen;
-    private String estiloMusical;
+    private final String nombre;
+    private final String paisOrigen;
+    private final String estiloMusical;
 
     public Artista(String nombre, String paisOrigen, String estiloMusical) {
         this.nombre = nombre;

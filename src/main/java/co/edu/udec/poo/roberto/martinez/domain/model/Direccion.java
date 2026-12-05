@@ -1,9 +1,9 @@
 package co.edu.udec.poo.roberto.martinez.domain.model;
 
 public class Direccion {
-    private String calle;
-    private String numero;
-    private String codigoPostal;
+    private final String calle;
+    private final String numero;
+    private final String codigoPostal;
 
     public Direccion(String calle, String numero, String codigoPostal) {
         this.calle = calle;
